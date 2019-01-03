@@ -2,7 +2,7 @@
 
 * 사전준비
 * 호출어인식
-* [Voice Recognition](https://github.com/sikisikisiki/gigagenieDOC/wiki/Voice-Recognition)
+* [Voice Recognition](https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/Voice-recognition)
 * 음성 합성
 * [Conversations](https://github.com/sikisikisiki/gigagenieDOC/wiki/Conversations)
 * 호출어-음성인식 연결
