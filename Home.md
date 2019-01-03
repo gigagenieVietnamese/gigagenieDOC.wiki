@@ -11,6 +11,7 @@ To use the GIGA Genie AI ​​Makers Kit, you need the Raspbian OS image provid
 2. After applying for service, Go to GIGA Genie developer portal > [Console> My Service](https://apilink.kt.co.kr/login/loginForm.do).
 3. Click on the 'OS Image' download button at the bottom of the first 'Service Information' on the left to download the OS image.
 4. Install the downloaded OS image on the SD card. How to install Raspbian OS, please refer [here](https://www.raspberrypi.org/documentation/installation/installing-images/README.md).
+
 AI Makers Kit 드라이버 설치
 ----------------------------
-기가지니 개발자포털에서 제공하는 OS 이미지에는 AI Makers Kit 드라이버가 이미 포함되어 있습니다. 따로 다운로드 받아서 설치하고 싶으시면 여기를 참고하세요. AI Makers Kit 드라이버 다운로드 및 설치 방법이 안내되어 있습니다.
+The AI ​​Makers Kit driver is already included in the OS image provided by the developer portal. If you want to download and install separately, please refer [here](https://github.com/gigagenie/ai-makers-kit/tree/master/driver) . Instructions for downloading and installing the AI ​​Makers Kit driver are provided.
