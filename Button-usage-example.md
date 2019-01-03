@@ -1,4 +1,5 @@
-`const gpio=require('rpi-gpio');
+`
+const gpio=require('rpi-gpio');
 const record=require('node-record-lpcm16');
 const aikit=require('./aimakerskitutil');
 
@@ -106,4 +107,5 @@ function startQueryVoice(){
 	mic.on('data',(data)=>{
     		ktstt.write({audioContent:data});
 	});
-};`
+};
+`
