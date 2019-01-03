@@ -13,5 +13,4 @@
 
 # FAQ
 
-* FAQ
 * [FAQ](naver.com)
