@@ -1,12 +1,12 @@
 Button usage example
 ==========================
 
-The AI ​​Makers Kit provides buttons. LED inside the button. Whether or not the button is pressed and LED control can be controlled by the next GPIO of Raspberry Pi. ( Refer to Using GPIO for GPIO )
+The AI ​​Makers Kit provides buttons. LED inside the button. Whether or not the button is pressed and LED control can be controlled by the next GPIO of Raspberry Pi. ( Refer to Using GPIO for GPIO ) 나중에 링크 박기
 
 * Physical Pin 29 (GPIO05): Button Switch Input Pin
 * Physical Pin 31 (GPIO06): Button LED Control Pin
 
-node.js uses a module called rpi-gpio. How to use node.js rpio-gpio is referring to.
+node.js uses a module called rpi-gpio. How to use it is referring to [node.js rpio-gpio](https://github.com/JamesBarwell/rpi-gpio.js).
 
 The following is an example of outputting the result as TTS by executing the speech recognition-dialog processing with queryByVoice when the button is pressed. Check the following example in advance.
 
@@ -14,7 +14,7 @@ The following is an example of outputting the result as TTS by executing the spe
 * ex6_queryByVoice.js: Example of receiving conversational analysis results by voice
 * ex7_kwsstt.js: Example of requesting voice recognition when a caller is detected
 * ex4_getText2VoiceStream.js: Example of outputting TTS to speaker
-* ex8_kwssttdss.js: Detection of caller - Voice recognition - Example of dialog-TTS output
+* ex8_kwssttdss.js: Example of Detection of caller - Voice recognition - Example of dialog-TTS output
 
 The following is an example of button usage.
 
