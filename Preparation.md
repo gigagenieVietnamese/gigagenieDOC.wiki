@@ -1,4 +1,4 @@
-# preparation
+# Preparation
 After applying for developer in developer portal, get client.json. client.json is a json file with the information needed to use AI.Makers.Kit. The example downloads the example source code from RaspberryPie's terminal as follows:
 
 >`$ git clone https://github.com/gigagenie/ai-makers-kit`
