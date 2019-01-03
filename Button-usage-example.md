@@ -1,7 +1,7 @@
 Button usage example
 ==========================
 
-The AI ​​Makers Kit provides buttons. LED inside the button. Whether or not the button is pressed and LED control can be controlled by the next GPIO of Raspberry Pi. ( Refer to Using GPIO for GPIO ) 나중에 링크 박기
+The AI ​​Makers Kit provides buttons. LED inside the button. Whether or not the button is pressed and LED control can be controlled by the next GPIO of Raspberry Pi. ( Refer to Using GPIO for GPIO ) ###나중에 링크 박기
 
 * Physical Pin 29 (GPIO05): Button Switch Input Pin
 * Physical Pin 31 (GPIO06): Button LED Control Pin
@@ -34,10 +34,10 @@ const pcmplay=new Speaker({
 	sampleRate:16000
 });
 
-//GPIO 설정
-gpio.setup(29,gpio.DIR_IN,gpio.EDGE_BOTH);//버튼 핀은 입력으로
-gpio.setup(31,gpio.DIR_LOW,write);//LED 는 출력으로 설정
-//GPIO Output에 대한 오류를 전달하는 콜백
+//GPIO setup
+gpio.setup(29,gpio.DIR_IN,gpio.EDGE_BOTH);//Button Pin set to input
+gpio.setup(31,gpio.DIR_LOW,write);//LED Pin set to output
+//Callbacks to signal errors for GPIO Output
 function write(err){
 	if(err) console.log('write Error:'+err);
 };
@@ -61,24 +61,24 @@ function initMic(){
 
 aikit.initializeJson(json_path,cert_path,proto_path);
 
-let sysStat=0;//0:버튼이 눌려지고 서비스를 제공할 준비가 되어 있음, 1: 서비스를 제공중임
+let sysStat=0;//0:The button is pressed and ready to provide service., 1: Providing services
 
-//GPIO에서 변화를 Detect 함
+//Detect changes in GPIO
 gpio.on('change',(channel,value)=>{
-	//29번 핀에 변화가 있는 경우
+	//If there is a change in pin 29
 	if(channel===29){
 		console.log('Channel:'+channel+' value is '+value);
-		//버튼이 눌려졌을 경우
+		//If button is pressed
 		if(value===false){
-			//서비스를 제공할 준비가 되어 있으면
+			//If It's ready to provide the service
 			if(sysStat===0) {
 				sysStat=1;
 				console.log('Button Pressed. Start Service');
-				//LED를 켜고
+				//Turn on the LED
 				gpio.write(31,true);
-				//샘플 사운드를 출력하고
+				//Outputs a sample sound
 				pcmplay.write(soundBuffer);
-				//1초후 queryVoice를 시작함
+				//queryVoice starts in one second
 				setTimeout(startQueryVoice,1000);
 			} 
 		}
@@ -97,9 +97,9 @@ function startQueryVoice(){
 				const actType=action.actType;
 				const mesg=action.mesg;
 				console.log('actType:'+actType+' mesg:'+mesg);
-				//actType에 따라 전문 영역 대화 구별
+				//Distinguish professional area Dialog according to actType
 				if(actType==='99' || actType==='601' || actType==='631' || actType==='607' || actType==='608' || actType==='606'){
-					//전문 영역 대화인 경우 TTS 플래이
+					//TTS play for professional area Dialog
 					let kttts=aikit.getText2VoiceStream({text:mesg,lang:0,mode:0});
 					kttts.on('error',(error)=>{
 						console.log('Error:'+error);
@@ -116,13 +116,13 @@ function startQueryVoice(){
 					});
 				} else record.stop();
 			} else record.stop();
-                            //LED를 끄고 상태 변경
+                            //Turn off LED and change status
 			gpio.write(31,false);
 			sysStat=0;
 		}
 	});
 	ktstt.write({reqOptions:{lang:0,userSession:'12345',deviceId:'D06190914TP808IQKtzq'}});
-	//마이크 입력을 처리함
+	//Process microphone input
 	let mic=initMic();
 	mic.on('data',(data)=>{
     		ktstt.write({audioContent:data});
