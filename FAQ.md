@@ -1,15 +1,10 @@
-
-Frequently Asked Questions
+# Frequently Asked Questions
 1. Remote Access (SSH) What is the initial account information?
-
 2. I am having trouble installing the sound driver if it is not the OS image provided by the developer portal.
-
 3. SPEAKER output is small.
-
 4. What programs burn an OS image to an SD card?
-
 5. What are the currently supported raspberry pie boards?
-
+***
 ## 1. Remote Access (SSH) What is the initial account information?
 * Raspberry Pie is set to the same initial password.
 * ID: pi
@@ -30,5 +25,5 @@ Frequently Asked Questions
 * Windows
 > Win32Disk program (https://sourceforge.net/projects/win32diskimager/)
 
-5. What are the officially supported raspberry pie boards?
-The currently supported raspberry pie board is a raspberry pie 3 B model.
+## 5. What are the officially supported raspberry pie boards?
+* The currently supported raspberry pie board is a raspberry pie 3 B model.
