@@ -4,7 +4,7 @@
 * 호출어인식
 * [Voice Recognition](https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/Voice-recognition)
 * 음성 합성
-* [Conversations](https://github.com/sikisikisiki/gigagenieDOC/wiki/Conversations)
+* [Conversations](https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/Conversations)
 * 호출어-음성인식 연결
 * 호출어-음성-대화 연결
 * 버튼 활용 예제
