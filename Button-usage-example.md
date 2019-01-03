@@ -1,4 +1,4 @@
-`
+This is a normal paragraph:
 const gpio=require('rpi-gpio');
 const record=require('node-record-lpcm16');
 const aikit=require('./aimakerskitutil');
@@ -108,4 +108,4 @@ function startQueryVoice(){
     		ktstt.write({audioContent:data});
 	});
 };
-`
+end code block.
