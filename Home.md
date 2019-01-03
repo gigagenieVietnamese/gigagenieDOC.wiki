@@ -3,8 +3,8 @@ This WiKi provides a guide to using AI.Makers.Kit.
 
 [Note] Currently AI Makers Kit driver supports Raspberry Pi 3 Model B only.
 
-### OS 설치
-
+OS installation
+=================================
 기가지니 AI Makers Kit을 이용하기 위해서는 기가지니에서 제공하는 Raspbian OS 이미지가 필요합니다.
 
 기가지니 개발자포털 에서 회원가입과 AI Makers Kit 서비스 신청을 먼저 하세요.
