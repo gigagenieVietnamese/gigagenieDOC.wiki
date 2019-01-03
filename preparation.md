@@ -24,3 +24,31 @@ $ cd ai-makers-kit
 $ cd nodejs
 $ npm install
 ```
+
+3. Install 'mplayer' for playing sound files and 'arecord' for recording
+>
+```
+$ sudo apt-get install mplayer –y
+$ sudo apt-get install alsa-utils
+```
+
+
+# Preparing to run the Python example
+1. Installing 'PyAudio' and 'GRPC' libraries
+>
+```
+$ cd ai-makers-kit
+$ cd python
+$ sudo apt-get install libasound-dev
+$ sudo apt-get install libportaudio0 libportaudio2 libportaudiocpp0 portaudio19-dev
+$ sudo apt-get install python-pip
+$ sudo pip install pyaudio
+$ sudo pip install grpcio grpcio-tools
+```
+2. Install keyword recognition module
+>
+```
+$ cd install
+$ sudo python –m easy_install ktkws-1.0.1-py2.7-linux-arm7l.egg
+```
+For more information on the AI ​​Makers Kit for Python, see [here](https://github.com/gigagenie/ai-makers-kit/blob/master/python/README.md).
