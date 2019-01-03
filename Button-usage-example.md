@@ -23,10 +23,10 @@ const gpio=require('rpi-gpio');
 const record=require('node-record-lpcm16');
 const aikit=require('./aimakerskitutil');
 
-//PCM 사운드 출력을 위한 모듈 설정
+//Module settings for PCM sound output
 const Speaker=require('speaker');
 const fs=require('fs');
-//Sample Sound 데이터 로드
+//Sample Sound data load
 const soundBuffer=fs.readFileSync('../data/sample_sound.wav');
 const pcmplay=new Speaker({
 	channels:1,
