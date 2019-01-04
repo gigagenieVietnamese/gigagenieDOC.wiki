@@ -1,9 +1,13 @@
 # Frequently Asked Questions
-1. Remote Access (SSH) What is the initial account information?
-2. I am having trouble installing the sound driver if it is not the OS image provided by the developer portal.
-3. SPEAKER output is small.
-4. What programs burn an OS image to an SD card?
-5. What are the currently supported raspberry pie boards?
+[1. Remote Access (SSH) What is the initial account information?](#1.-remote-access-(ssh)-what-is-the-initial-account-information?)
+
+[2. I am having trouble installing the sound driver if it is not the OS image provided by the developer portal.](#2)
+
+[3. SPEAKER output is small.](#3)
+
+[4. What programs burn an OS image to an SD card?](#4)
+
+[5. What are the currently supported raspberry pie boards?](#5)
 ***
 ## 1. Remote Access (SSH) What is the initial account information?
 * Raspberry Pie is set to the same initial password.
