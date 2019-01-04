@@ -5,8 +5,8 @@
 * [Voice Recognition](https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/Voice-recognition)
 * [Voice Synthesis](https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/Voice-Synthesis)
 * [Dialog](https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/Dialog)
-* [Wake-Words-Voice-Recognition Connection](https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/Wake-Words-Voice-Recognition-Connection)
-* [Wake-Words-Voice Recognition Conversation Connection](https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/Wake-Words-Voice-Recognition-Conversation-Connection)
+* [Wake Words Voice Recognition Connection](https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/Wake-Words-Voice-Recognition-Connection)
+* [Wake Words Voice Recognition Conversation Connection](https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/Wake-Words-Voice-Recognition-Conversation-Connection)
 * [Button Usage Example](https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/Button-usage-example)
 * [GPIO Pinout](https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/Using-GPIO)
 * GRPC API Standard
