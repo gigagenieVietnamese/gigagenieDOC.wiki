@@ -13,4 +13,4 @@
 
 # FAQ
 
-* [FAQ](naver.com)
+* [FAQ](https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/FAQ)
