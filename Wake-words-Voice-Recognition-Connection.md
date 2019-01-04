@@ -1,4 +1,4 @@
-# Example of voice recognition connection after caller recognition
+# Example of voice recognition connection after wake-words recognition
 In general, AI speakers use keyword recognition as a starting point for accepting commands. In other words, after the keyword recognition, it gets some voice commands. For example, "기가지니, Let me know the weather today." Example ex7_kwsstt.js is an example of node.js that allows speech recognition after keyword recognition.
 <pre><code>
     const record=require('node-record-lpcm16');
