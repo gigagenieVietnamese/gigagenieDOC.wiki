@@ -9,7 +9,7 @@
 * [#호출어-음성-대화 연결]()
 * [Button Usage Example](https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/Button-usage-example)
 * [GPIO Pinout](https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/Using-GPIO)
-* [#GRPC API 규격]()
+* GRPC API 규격
 
 # FAQ
 
