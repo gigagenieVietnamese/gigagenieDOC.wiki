@@ -1,9 +1,9 @@
-# Caller-Voice Recognition-Conversation Connection
+# Wake-words-Voice Recognition-Conversation Connection
 Generally, when a call is detected, the user's command is changed into a text in the voice recognition process, and the text has a procedure of interpreting the intention (conversation). Before proceeding with this example, check the following example.
 
 * ex1_kwstest.js: KWS application example
 * ex6_queryByVoice.js: Example of receiving conversational analysis results by voice
-* ex7_kwsstt.js: Example of requesting voice recognition when a caller is detected
+* ex7_kwsstt.js: Example of requesting voice recognition when a wake-words is detected
 * ex4_getText2VoiceStream.js: Example of outputting TTS to speaker
 
 Here is an example of a call-to-speech-conversation connection.
@@ -102,7 +102,7 @@ function startQueryVoice(){
 This example also has a mode variable that distinguishes whether the mic input is passed to the kws module or the queryByText, as ex7_kwsstt.js. If mode is 0, it sends the microphone input to kws module. If mode is 1, it sends it to queryByText.
 
 1. Pass the microphone input to kws module.
-1. If the caller is detected here, it outputs a sample sound.
+1. If the wake-words is detected here, it outputs a sample sound.
 1. After a second, call the startQueryVoice function.
 1. If this is not the current kws detection mode (mode === 1), PCM data is transmitted to queryByText.
 1. Here, in the queryByText result, the distinction of the special area such as general chat can be distinguished by the actType. The types according to 'actType' are as follows
