@@ -3,7 +3,7 @@
 * [Preparation](https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/Preparation)
 * [Caller Word recognition](https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/Caller-recognition)
 * [Voice Recognition](https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/Voice-recognition)
-* [#음성 합성]()
+* [Voice Synthesis](https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/Voice-Synthesis)
 * [Conversations](https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/Conversations)
 * [#호출어-음성인식 연결]()
 * [Caller-Voice Recognition-Conversation Connection](https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/Caller-Voice-Recognition-Conversation-Connection)
