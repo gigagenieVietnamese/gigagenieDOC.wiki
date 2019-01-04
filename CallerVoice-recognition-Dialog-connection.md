@@ -1,5 +1,5 @@
 # Caller-Voice Recognition-Conversation Connection
-Generally, when a call is detected, the user's command is changed into a text in the speech recognition process, and the text has a procedure of interpreting the intention (conversation). Before proceeding with this example, check the following example.
+Generally, when a call is detected, the user's command is changed into a text in the voice recognition process, and the text has a procedure of interpreting the intention (conversation). Before proceeding with this example, check the following example.
 
 * ex1_kwstest.js: KWS application example
 * ex6_queryByVoice.js: Example of receiving conversational analysis results by voice
@@ -101,13 +101,13 @@ function startQueryVoice(){
 ```
 This example also has a mode variable that distinguishes whether the mic input is passed to the kws module or the queryByText, as ex7_kwsstt.js. If mode is 0, it sends the microphone input to kws module. If mode is 1, it sends it to queryByText.
 
-1. To the microphone input to the kws module.
-1. When the caller is detected in
+1. Pass the microphone input to kws module.
+1. If the caller is detected here, it outputs a sample sound.
 1. After a second, call the startQueryVoice function.
-1. (Mode === 1), the PCM data is transmitted to the queryByText.
-1. In the queryByText result, in general chat, the distinction of specialized domain can be distinguished by actType. The types according to actType are as follows
+1. If this is not the current kws detection mode (mode === 1), PCM data is transmitted to queryByText.
+1. Here, in the queryByText result, the distinction of the special area such as general chat can be distinguished by the actType. The types according to 'actType' are as follows
 * actType == 99: General chat (eg Hi, who is president of Korea)
-* actType == 601: Knowledge QA (eg What is Seo Taiji's real name)
+* actType == 601: Knowledge QA (eg What is Nguyen Quang Hai's real name)
 * actType == 631: Time (for example, what time is it now)
 * actType == 607: date (eg today is the day)
 * actType == 608: Day of week (for example, what day is today)
