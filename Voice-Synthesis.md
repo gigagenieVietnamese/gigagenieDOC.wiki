@@ -1,5 +1,5 @@
 # Voice Synthesis
-The speech synthesis provides synthesized voice file of WAV type for Korean text. It is synthesized by KT AI Server using GRPC protocol and provided as a call function in aimakerskitutil module. A detailed description of the GRPC API can be found in (ㅇㅇ). Speech synthesis is a method of generating a URL capable of playing a wav file or receiving a stream data itself.
+The Voice Synthesis provides synthesized voice file of WAV type for Korean text. It is synthesized by KT AI Server using GRPC protocol and provided as a call function in aimakerskitutil module. A detailed description of the GRPC API can be found in (ㅇㅇ). Voiece synthesis is a method of generating a URL capable of playing a wav file or receiving a stream data itself.
 
 1. Example of URL generation method The following example shows how to generate a URL.
 ```
