@@ -12,9 +12,9 @@ The following is an example of outputting the result as TTS by executing the spe
 
 * ex1_kwstest.js: KWS application example
 * ex6_queryByVoice.js: Example of receiving conversational analysis results by voice
-* ex7_kwsstt.js: Example of requesting voice recognition when a caller is detected
+* ex7_kwsstt.js: Example of requesting voice recognition when a wake-word is detected
 * ex4_getText2VoiceStream.js: Example of outputting TTS to speaker
-* ex8_kwssttdss.js: Example of Detection of caller - Voice recognition - Example of dialog-TTS output
+* ex8_kwssttdss.js: Example of Detection of wake-word - Voice recognition - Example of dialog-TTS output
 
 The following is an example of button usage.
 
