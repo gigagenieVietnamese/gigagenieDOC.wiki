@@ -6,7 +6,7 @@
 * [#음성 합성]()
 * [Conversations](https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/Conversations)
 * [#호출어-음성인식 연결]()
-* [Caller-Voice Recognition-Conversation Connection]()
+* [Caller-Voice Recognition-Conversation Connection](https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/Caller-Voice-Recognition-Conversation-Connection)
 * [Button Usage Example](https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/Button-usage-example)
 * [GPIO Pinout](https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/Using-GPIO)
 * GRPC API 규격
