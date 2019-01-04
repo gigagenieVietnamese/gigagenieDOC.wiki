@@ -9,7 +9,7 @@
 * [Caller-Voice Recognition Conversation Connection](https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/Caller-Voice-Recognition-Conversation-Connection)
 * [Button Usage Example](https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/Button-usage-example)
 * [GPIO Pinout](https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/Using-GPIO)
-* GRPC API 규격
+* GRPC API Standard
 
 # FAQ
 
