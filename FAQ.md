@@ -1,15 +1,15 @@
 # Frequently Asked Questions
-[1. Remote Access (SSH) What is the initial account information?](#1.remoteaccess(ssh)whatistheinitialaccountinformation?)
+[1. Remote Access (SSH) What is the initial account information?](#https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/FAQ/_edit#1-remote-access-ssh-what-is-the-initial-account-information)
 
-[2. I am having trouble installing the sound driver if it is not the OS image provided by the developer portal.](#id-section2)
+[2. I am having trouble installing the sound driver if it is not the OS image provided by the developer portal.](#https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/FAQ/_edit#2-i-am-having-trouble-installing-the-sound-driver-if-it-is-not-the-os-image-provided-by-the-developer-portal)
 
-[3. SPEAKER output is small.](#id-section3)
+[3. SPEAKER output is small.](#https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/FAQ/_edit#3-speaker-output-is-small)
 
-[4. What programs burn an OS image to an SD card?](#id-section4)
+[4. What programs burn an OS image to an SD card?](https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/FAQ/_edit#4-what-programs-burn-an-os-image-to-an-sd-card)
 
-[5. What are the currently supported raspberry pie boards?](#id-section5)
+[5. What are the currently supported raspberry pie boards?](#https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/FAQ/_edit#5-what-are-the-officially-supported-raspberry-pie-boards)
 ***
-## 1.RemoteAccess(SSH)Whatistheinitialaccountinformation?
+## 1. Remote Access (SSH) What is the initial account information?
 * Raspberry Pie is set to the same initial password.
 * ID: pi
 * PW: raspberry
