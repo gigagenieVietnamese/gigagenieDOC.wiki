@@ -1,12 +1,12 @@
-# Wake-words-Voice Recognition-Conversation Connection
-Generally, when a call is detected, the user's command is changed into a text in the voice recognition process, and the text has a procedure of interpreting the intention (conversation). Before proceeding with this example, check the following example.
+# Wake-words-Voice Recognition-Dialog Connection
+Generally, when a call is detected, the user's command is changed into a text in the voice recognition process, and the text has a procedure of interpreting the intention (Dialog). Before proceeding with this example, check the following example.
 
 * ex1_kwstest.js: KWS application example
-* ex6_queryByVoice.js: Example of receiving conversational analysis results by voice
+* ex6_queryByVoice.js: Example of receiving Dialog analysis results by voice
 * ex7_kwsstt.js: Example of requesting voice recognition when a wake-words is detected
 * ex4_getText2VoiceStream.js: Example of outputting TTS to speaker
 
-Here is an example of a call-to-speech-conversation connection.
+Here is an example of a call-to-speech-Dialog connection.
 
 const record = require ('node-record-lpcm16'); const aikit = require ('. / aimakerskitutil'); const ktkws = require ('./ ktkws'); const Speaker = require ('speaker'); const fs = require ('fs');
 
