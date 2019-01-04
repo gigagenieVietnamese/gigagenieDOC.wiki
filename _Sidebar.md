@@ -1,6 +1,6 @@
 # User Guide
 
-* [#사전준비]()
+* [사전준비](https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/Preparation)
 * [#호출어인식]()
 * [Voice Recognition](https://github.com/gigagenieVietnamese/gigagenieDOC/wiki/Voice-recognition)
 * [#음성 합성]()
